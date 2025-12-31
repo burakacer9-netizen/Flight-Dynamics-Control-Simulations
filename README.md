@@ -3,7 +3,7 @@ MATLAB/Simulink based 3-DOF and 6-DOF flight dynamics modeling and control for s
 
 # Uçuş Dinamiği Modelleme ve Kontrol Simülasyonları (Cessna 182 & F-16)
 
-Bu depo (repository); **Cessna 182** ve **F-16** hava aracı platformları için geliştirilen 3-DOF ve 6-DOF (Serbestlik Dereceli) uçuş dinamiği modelleme, simülasyon ve kontrol çalışmalarımı içermektedir.
+Bu depo (repository); **Cessna 182** ve **F-16** hava aracı platformları için geliştirilen 3-DOF ve 6-DOF (Serbestlik Dereceli) uçuş dinamiği modelleme, simülasyon ve kontrol çalışmalarımı içermektedir. Ayrıca geliştirilen projelerin sunumlarını içermektedir.
 
 ## 🚀 Proje Özeti
 
